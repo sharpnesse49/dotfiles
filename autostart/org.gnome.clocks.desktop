@@ -1,5 +1,0 @@
-[Desktop Entry]
-Type=Application
-Name=Horloges
-X-XDP-Autostart=org.gnome.clocks
-Exec=gnome-clocks --gapplication-service

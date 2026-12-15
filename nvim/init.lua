@@ -1,9 +1,8 @@
 vim.pack.add({
-	"https://github.com/lewis6991/gitsigns.nvim",
-	"https://github.com/Mofiqul/adwaita.nvim",
+	"https://github.com/sainnhe/edge",
 })
 
 vim.opt.cursorline = true
 vim.opt.number = true
 
-vim.cmd[[colorscheme adwaita]]
+vim.cmd[[colorscheme edge]]

@@ -13,6 +13,7 @@ gnome-characters
 gnome-console
 gnome-control-center
 gnome-disk-utility
+gnome-keyring
 gnome-shell
 gnome-system-monitor
 gnome-text-editor

@@ -1,0 +1,280 @@
+# Ce fichier viminfo a été généré par Vim 9.2.
+# Vous pouvez l'éditer, mais soyez prudent.
+
+# Viminfo version
+|1,4
+
+# 'encoding' dans lequel ce fichier a été écrit
+*encoding=utf-8
+
+
+# hlsearch on (H) or off (h):
+~h
+# Historique ligne de commande (chronologie décroissante) :
+:q
+|2,0,1797679478,,"q"
+:q!
+|2,0,1797634434,,"q!"
+:FZF
+|2,0,1797634410,,"FZF"
+:w
+|2,0,1797634177,,"w"
+:new .vimrc
+|2,0,1797634114,,"new .vimrc"
+:cd ~/
+|2,0,1797634102,,"cd ~/"
+:help configuration
+|2,0,1797634017,,"help configuration"
+:help config
+|2,0,1797634001,,"help config"
+:f
+|2,0,1797633970,,"f"
+:help
+|2,0,1797633964,,"help"
+:cd vim/
+|2,0,1797633767,,"cd vim/"
+:ls
+|2,0,1797633736,,"ls"
+:cd .config/
+|2,0,1797633734,,"cd .config/"
+
+# Historique chaîne de recherche (chronologie décroissante) :
+
+# Historique expression (chronologie décroissante) :
+
+# Historique ligne de saisie (chronologie décroissante) :
+
+# Historique Ligne de débogage (chronologie décroissante) :
+
+# Registres :
+
+# Marques dans le fichier :
+'0  20  0  ~/Projets/doto/main.py
+|4,48,20,0,1797679478,"~/Projets/doto/main.py"
+'1  9  9  ~/Images/Camera/Photo du 2026-12-15 10-25-21.366240.jpeg
+|4,49,9,9,1797634434,"~/Images/Camera/Photo du 2026-12-15 10-25-21.366240.jpeg"
+'2  86  38  ~/Projets/doto/main.py
+|4,50,86,38,1797634264,"~/Projets/doto/main.py"
+'3  86  38  ~/Projets/doto/main.py
+|4,51,86,38,1797634264,"~/Projets/doto/main.py"
+'4  4  0  ~/.vimrc
+|4,52,4,0,1797634197,"~/.vimrc"
+'5  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,53,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+
+# Liste de sauts (le plus récent en premier) :
+-'  20  0  ~/Projets/doto/main.py
+|4,39,20,0,1797679478,"~/Projets/doto/main.py"
+-'  1  0  ~/Projets/doto/main.py
+|4,39,1,0,1797679474,"~/Projets/doto/main.py"
+-'  9  9  ~/Images/Camera/Photo du 2026-12-15 10-25-21.366240.jpeg
+|4,39,9,9,1797634434,"~/Images/Camera/Photo du 2026-12-15 10-25-21.366240.jpeg"
+-'  9  9  ~/Images/Camera/Photo du 2026-12-15 10-25-21.366240.jpeg
+|4,39,9,9,1797634434,"~/Images/Camera/Photo du 2026-12-15 10-25-21.366240.jpeg"
+-'  1  0  ~/Images/Camera/Photo du 2026-12-15 10-25-21.366240.jpeg
+|4,39,1,0,1797634416,"~/Images/Camera/Photo du 2026-12-15 10-25-21.366240.jpeg"
+-'  1  0  ~/Images/Camera/Photo du 2026-12-15 10-25-21.366240.jpeg
+|4,39,1,0,1797634416,"~/Images/Camera/Photo du 2026-12-15 10-25-21.366240.jpeg"
+-'  86  38  ~/Projets/doto/main.py
+|4,39,86,38,1797634264,"~/Projets/doto/main.py"
+-'  86  38  ~/Projets/doto/main.py
+|4,39,86,38,1797634264,"~/Projets/doto/main.py"
+-'  86  38  ~/Projets/doto/main.py
+|4,39,86,38,1797634264,"~/Projets/doto/main.py"
+-'  1  0  ~/Projets/doto/main.py
+|4,39,1,0,1797634251,"~/Projets/doto/main.py"
+-'  1  0  ~/Projets/doto/main.py
+|4,39,1,0,1797634251,"~/Projets/doto/main.py"
+-'  4  0  ~/.vimrc
+|4,39,4,0,1797634197,"~/.vimrc"
+-'  4  0  ~/.vimrc
+|4,39,4,0,1797634197,"~/.vimrc"
+-'  4  0  ~/.vimrc
+|4,39,4,0,1797634197,"~/.vimrc"
+-'  4  0  ~/.vimrc
+|4,39,4,0,1797634197,"~/.vimrc"
+-'  4  0  ~/.vimrc
+|4,39,4,0,1797634197,"~/.vimrc"
+-'  4  0  ~/.vimrc
+|4,39,4,0,1797634197,"~/.vimrc"
+-'  4  0  ~/.vimrc
+|4,39,4,0,1797634197,"~/.vimrc"
+-'  4  0  ~/.vimrc
+|4,39,4,0,1797634197,"~/.vimrc"
+-'  1  0  ~/.vimrc
+|4,39,1,0,1797634190,"~/.vimrc"
+-'  1  0  ~/.vimrc
+|4,39,1,0,1797634190,"~/.vimrc"
+-'  1  0  ~/.vimrc
+|4,39,1,0,1797634190,"~/.vimrc"
+-'  1  0  ~/.vimrc
+|4,39,1,0,1797634190,"~/.vimrc"
+-'  1  0  ~/.vimrc
+|4,39,1,0,1797634190,"~/.vimrc"
+-'  1  0  ~/.vimrc
+|4,39,1,0,1797634190,"~/.vimrc"
+-'  1  0  ~/.vimrc
+|4,39,1,0,1797634190,"~/.vimrc"
+-'  1  0  ~/.vimrc
+|4,39,1,0,1797634190,"~/.vimrc"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  4  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,4,0,1797633470,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+-'  1  0  ~/Projets/dotfiles/nvim/init.lua
+|4,39,1,0,1797633463,"~/Projets/dotfiles/nvim/init.lua"
+
+# Historique des marques dans les fichiers (les plus récentes en premier) :
+
+> ~/Projets/doto/main.py
+	*	1797679477	0
+	"	20	0
+
+> ~/Images/Camera/Photo du 2026-12-15 10-25-21.366240.jpeg
+	*	1797634432	0
+	"	9	9
+	.	11	7
+	+	11	7
+
+> ~/.vimrc
+	*	1797634196	0
+	"	4	0
+	^	4	14
+	.	4	13
+	+	1	8
+	+	5	0
+	+	4	13
+
+> /usr/share/vim/vim92/doc/netbeans.txt
+	*	1797634072	0
+	"	176	41
+
+> /usr/share/vim/vim92/doc/help.txt
+	*	1797633991	0
+	"	50	0
+
+> ~/Projets/dotfiles/nvim/init.lua
+	*	1797633468	0
+	"	4	0
